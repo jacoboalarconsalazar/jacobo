@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Jacobo Gas Station</title>
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="brand">
+        <img class="logo" src="assets/pump.svg" alt="Jacobo logo" />
+        <div>
+          <h1>Jacobo Gas Station</h1>
+          <p class="tag">Friendly fuel, fast service</p>
+        </div>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="prices">
+        <h2>Fuel Prices</h2>
+        <div class="cards">
+          <article class="card">
+            <h3>Regular</h3>
+            <p class="price" id="price-regular">$1.45</p>
+          </article>
+          <article class="card">
+            <h3>Plus</h3>
+            <p class="price" id="price-plus">$1.65</p>
+          </article>
+          <article class="card">
+            <h3>Diesel</h3>
+            <p class="price" id="price-diesel">$1.55</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="calculator">
+        <h2>Fuel Calculator</h2>
+        <form id="calc-form">
+          <label for="fuel">Fuel type</label>
+          <select id="fuel">
+            <option value="regular">Regular</option>
+            <option value="plus">Plus</option>
+            <option value="diesel">Diesel</option>
+          </select>
+
+          <label for="liters">Liters</label>
+          <input id="liters" type="number" min="0" step="0.1" placeholder="e.g. 20" />
+
+          <button type="submit">Calculate</button>
+        </form>
+        <p id="calc-result" class="result" aria-live="polite"></p>
+      </section>
+
+      <section class="info">
+        <h2>Contact & Hours</h2>
+        <p><strong>Address:</strong> 123 Main St — Your Town</p>
+        <p><strong>Phone:</strong> (555) 123-4567</p>
+        <p><strong>Hours:</strong> Mon–Sun 6:00 — 23:00</p>
+        <p><a href="#" id="directions">Get directions (placeholder)</a></p>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <small>&copy; <span id="year"></span> Jacobo Gas Station</small>
+    </footer>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,9 @@
+{
+  "source": "local",
+  "updated": "2025-11-13T12:00:00Z",
+  "prices": {
+    "regular": 1.45,
+    "plus": 1.65,
+    "diesel": 1.55
+  }
+}

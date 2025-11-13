@@ -1,0 +1,36 @@
+/* Basic reset */
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%;font-family:Inter,system-ui,Arial,Helvetica,sans-serif;color:#222}
+body{background:#f6f8fb;display:flex;flex-direction:column}
+
+.site-header{background:#fff;border-bottom:1px solid #e6e9ee;padding:18px}
+.brand{max-width:1000px;margin:0 auto;display:flex;align-items:center;gap:14px}
+.logo{width:56px;height:56px}
+.brand h1{font-size:20px}
+.site-header{box-shadow:0 1px 0 rgba(10,20,30,0.04)}
+.brand img.logo{border-radius:8px}
+.prices h2{display:flex;align-items:center;justify-content:space-between}
+.prices h2 small{font-weight:400;color:#666;font-size:12px}
+.tag{color:#666;font-size:13px}
+
+.container{max-width:1000px;margin:24px auto;padding:0 16px;flex:1}
+.prices h2,.calculator h2,.info h2{margin-bottom:12px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px}
+.card{background:#fff;padding:14px;border-radius:8px;border:1px solid #e6e9ee;box-shadow:0 2px 6px rgba(15,20,25,0.03)}
+.card h3{font-size:16px;margin-bottom:6px}
+.price{font-weight:700;font-size:18px;color:#0b6baf}
+
+.tag{font-size:13px;color:#35507a}
+
+.calculator{margin-top:20px}
+#calc-form{display:grid;grid-template-columns:1fr 1fr auto;gap:10px;align-items:end}
+label{display:block;font-size:13px;color:#333}
+input,select{padding:8px;border:1px solid #ccd6e0;border-radius:6px}
+button{background:#0066cc;color:#fff;padding:10px 14px;border:none;border-radius:6px;cursor:pointer}
+.result{margin-top:12px;font-weight:600}
+
+.info{margin-top:22px;padding:14px;background:#fff;border-radius:8px;border:1px solid #e6e9ee}
+
+.site-footer{background:#fff;border-top:1px solid #e6e9ee;padding:12px;text-align:center}
+
+@media(max-width:600px){#calc-form{grid-template-columns:1fr;}}
